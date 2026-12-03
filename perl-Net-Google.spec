@@ -1,7 +1,7 @@
 %define module	Net-Google
 %define name	perl-%{module}
 %define version 1.0.1
-%define release 9
+%define release 10
 
 Name:		%{name}
 Version:	%{version}
@@ -10,7 +10,7 @@ Summary:	Simple OOP-ish interface to the Google SOAP API
 License:	GPL or Artistic
 Group:		Development/Perl
 Source:		ftp://ftp.perl.org/pub/CPAN/modules/by-module/Net/%{module}-%{version}.tar.bz2
-URL:		https://search.cpan.org/dist/%{module}
+URL:		https://metacpan.org/dist/Net-Google
 %if %{mdkversion} < 1010
 BuildRequires:	perl-devel
 %endif
